@@ -1,5 +1,9 @@
 Welcome to the OpenOversight wiki!
 
+# Police Data Resources
+
+* Body cameras if the footage can be FOIAed in your state
+* [Public cameras operated by police](https://portal.chicagopolice.org/portal/page/portal/ClearPath/About%20CPD/POD%20Program). Try to FOIA for camera data from times and locations there are likely to be police officers in public spaces (e.g. during the day near police departments). Resolution might be an issue, but it's worth a shot, and many surveillance camears do have zoom capability.
 
 # Crowdsourcing Resources
 

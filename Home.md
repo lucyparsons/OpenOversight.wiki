@@ -1,5 +1,13 @@
 Welcome to the OpenOversight wiki!
 
+# Getting Rosters into OpenOversight
+
+In order to add roster data to OpenOversight, you must have an Administrator account on a running instance.
+
+1. The administrator should first add a new department to OpenOversight. They can do this by going to "Volunteer" -> "Add Department". 
+2. The administrator can now add police officers to OpenOversight by navigating to "Volunteer" -> "Add Officer".
+3. For each officer, you should fill out the form with as much data as you have from the roster.
+
 # Police Data Sources
 
 There are many ways that one can get data on police officers, here are a few ideas:

@@ -17,7 +17,7 @@ There are many ways that one can get data on police officers, here are a few ide
 
 # Crowdsourcing Resources
 
-* "Data Quality using Crowdsourcing Techniques" - http://gureckislab.org/mtworkshop/
+* "[Data Quality using Crowdsourcing Techniques](https://web.archive.org/web/20200925113432/http://gureckislab.org/mtworkshop/#1)"
 
 * Crowdflower
 
